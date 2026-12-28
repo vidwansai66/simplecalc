@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/simplecalc/static/css/main.dca8bc1c.css",
+    "main.js": "/simplecalc/static/js/main.51efab59.js",
+    "static/js/453.ecf23b8b.chunk.js": "/simplecalc/static/js/453.ecf23b8b.chunk.js",
+    "index.html": "/simplecalc/index.html",
+    "main.dca8bc1c.css.map": "/simplecalc/static/css/main.dca8bc1c.css.map",
+    "main.51efab59.js.map": "/simplecalc/static/js/main.51efab59.js.map",
+    "453.ecf23b8b.chunk.js.map": "/simplecalc/static/js/453.ecf23b8b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dca8bc1c.css",
+    "static/js/main.51efab59.js"
+  ]
+}
